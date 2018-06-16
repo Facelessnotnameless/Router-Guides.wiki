@@ -15,3 +15,10 @@ Situation:
 * Restrict your children's internet and make them do chores?
 
 If the thought "I wish they'd get off the Wi-Fi" ever crossed your mind, then this could be for you!
+
+### Sidenotes:
+
+Some router's may only filter wireless devices so anything that's connected by ethernet/wired may not be filtered
+
+However some router's may filter both
+This may only work on devices connected by WiFi, not ethernet/wired! - on my router their is only the option for wireless MAC filtering however you router may filter both wireless and wired devices
