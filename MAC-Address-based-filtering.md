@@ -54,7 +54,8 @@ There are various apps on the Google Play Store and the Apple App Store which al
 
 Android
 
-<a href='https://play.google.com/store/apps/details?id=com.tools.netgel.netx'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80px'/></a>
+NetX Network Tools
+<a href='https://lh3.googleusercontent.com/OG6Q08zy0GAtoX05PUMd8LiOnpG6qdNBObrYgOZ6fyJr95WeJRrnjh3DM3azxFnj4Vd5=s180'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80px'/></a>
 
 ##### Getting the MAC address from the device itself
 
