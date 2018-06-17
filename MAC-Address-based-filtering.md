@@ -235,7 +235,7 @@ Unfortunately I won't be able to cover this here as there are just too many devi
 ```
 find mac address of <name of your device>
 ```
-If you have a less common device and have tried searching for guides and yielded no luck then if you send me a PM or make a reply on the [Reddit]() post then either me or someone may be able to help you
+If you have a less common device and have tried searching for guides and yielded no luck then if you send me a PM or make a reply on the [Reddit](https://www.reddit.com/user/Facelessnotnameless/comments/8rrowe/router_guides/) post then either me or someone may be able to help you
 
 ##### 3. Viewing the MAC address from your router
 
