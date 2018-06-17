@@ -267,4 +267,4 @@ To help make it easier for everyone to find I will provide a table with list of 
 
 If your brand / model isn't listed or the links are out of date then please PM or open an issue.
 
-Reddit: [Facelessnotnameless](www.reddit.com/u/Facelessnotnameless)
+Reddit: [Facelessnotnameless](https://www.reddit.com/user/Facelessnotnameless/comments/8rrowe/router_guides/)
