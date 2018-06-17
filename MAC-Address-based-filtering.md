@@ -50,13 +50,13 @@ I will include instructions on how to find the gateway IP on each desktop OS as 
 
 Clicking on the OS you are using to get to the correct section:
 
-[Windows](https://github.com/Facelessnotnameless/Router-Guides/wiki/#windows-users)
+[Windows](https://github.com/Facelessnotnameless/Router-Guides/wiki/_new#windows-users)
 
-[Mac OS](https://github.com/Facelessnotnameless/Router-Guides/wiki/#mac-users)
+[Mac OS](https://github.com/Facelessnotnameless/Router-Guides/wiki/_new#mac-users)
 
-[Linux](https://github.com/Facelessnotnameless/Router-Guides/wiki/#linux-users)
+[Linux](https://github.com/Facelessnotnameless/Router-Guides/wiki/_new#linux-users)
 
-[Android & iOS](https://github.com/Facelessnotnameless/Router-Guides/wiki/#android--ios)
+[Android & iOS](https://github.com/Facelessnotnameless/Router-Guides/wiki/_new#android--ios)
 
 ---
 
